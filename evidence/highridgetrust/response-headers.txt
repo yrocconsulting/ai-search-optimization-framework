@@ -1,0 +1,26 @@
+HTTP/2 200 
+date: Thu, 03 Dec 2026 03:44:00 GMT
+content-type: text/html; charset=UTF-8
+server: cloudflare
+vary: Accept-Encoding
+vary: Accept-Encoding,Cookie
+link: <https://www.highridgetrust.com/wp-json/>; rel="https://api.w.org/"
+link: <https://www.highridgetrust.com/wp-json/wp/v2/pages/327>; rel="alternate"; title="JSON"; type="application/json"
+link: <https://www.highridgetrust.com/>; rel=shortlink
+x-powered-by: WP Engine
+x-cacheable: SHORT
+cache-control: max-age=600, stale-if-error=86400
+x-cache: HIT: 1
+x-cache-group: normal
+last-modified: Thu, 03 Dec 2026 03:40:23 GMT
+cf-cache-status: HIT
+set-cookie: __cf_bm=xIv49jHVe97YBNGAD23Jc_YNVZA90AC0bBbG50eqpFU-1796269440.4139326-1.0.1.1-nChlKYEAJCpaYvCzoCviolPuP9eOtCOF8sCcyqn79Z5pu_BIZkvEfwRD16a.vuWRDafoesMnpm1220ONlloBQ5bYsnBrD8n6fX8B53tjbyEwYFnfHXHuigAO72jPrAcG; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=www.highridgetrust.com; Expires=Thu, 03 Dec 2026 04:14:00 GMT
+age: 291
+cf-ray: a63f92029f56eb08-ORD
+alt-svc: h3=":443"; ma=86400
+
+HTTP/1.1 301 Moved Permanently
+date: Thu, 03 Dec 2026 03:44:01 GMT
+content-type: text/html; charset=UTF-8
+server: cloudflare
+vary: accept-encoding

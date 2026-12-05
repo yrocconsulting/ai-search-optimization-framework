@@ -275,10 +275,19 @@ function checkWin(){
   $('winT').textContent=moves<=L.k?'Perfect!':'Level complete!';
   $('winP').textContent='Solved in '+moves+' move'+(moves===1?'':'s')+' · perfect is '+L.k;
   $('winNext').style.display=L.n<TOTAL?'':'none';
-  setTimeout(()=>$('winM').classList.add('on'),450);
+  $('winNext').textContent='Next level';
+  clearInterval(autoT);
+  setTimeout(()=>{
+    $('winM').classList.add('on');
+    if(L.n>=TOTAL)return;
+    let left=3;
+    const show=()=>$('winNext').textContent='Next level in '+left+'…';
+    show();
+    autoT=setInterval(()=>{left--;if(left<=0){clearInterval(autoT);$('winM').classList.remove('on');load(L.n+1)}else show()},800);
+  },450);
 }
 
-let toastT;
+let toastT,autoT;
 function toast(t){const el=$('toast');el.textContent=t;el.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>el.classList.remove('on'),1800)}
 
 // ---------- drawing ----------
@@ -353,8 +362,8 @@ $('hint').onclick=()=>{
   paths=paths.map((p,j)=>{if(j===k)return s.slice();const cut=p.findIndex(c=>set.has(c));return cut<0?p:p.slice(0,cut)});
   hintsLeft--;moves++;lastColor=k;pulse[k]=performance.now();tick();hud();draw();checkWin();
 };
-$('winNext').onclick=()=>{$('winM').classList.remove('on');load(L.n+1)};
-$('winAgain').onclick=()=>{$('winM').classList.remove('on');load(L.n)};
+$('winNext').onclick=()=>{clearInterval(autoT);$('winM').classList.remove('on');load(L.n+1)};
+$('winAgain').onclick=()=>{clearInterval(autoT);$('winM').classList.remove('on');load(L.n)};
 $('helpBtn').onclick=()=>$('helpM').classList.add('on');
 $('helpClose').onclick=()=>$('helpM').classList.remove('on');
 let tab=0;

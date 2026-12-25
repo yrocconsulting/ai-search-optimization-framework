@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Auto center demo</title>
+<meta name="claude:search" content="Demo website for a fictional neighborhood car repair shop, Juniper Lane Auto. Visitors browse services, specials and financing, estimate monthly payments and try an appointment request form. Petrol green and coral, with an illustrated car on a lift. Also: mechanic site, auto repair landing page, pitch mock-up.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b2224);--ink:light-dark(#12292b,#eaf5f3);--soft:light-dark(#dff0ea,#123437);--line:light-dark(#b3cdc7,#34595b);--link:light-dark(#0d5558,#8fdcd0);--petrol:#0d4a4e;--coral:#ff6a45}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(36px,5vw,68px) max(5vw,16px,calc((100vw - 1240px)/2))}
+.top{padding-block:10px;display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;background:var(--bg)}
+.top nav{display:flex;flex-wrap:wrap;gap:0 18px;margin-left:auto}
+a{color:var(--link)}.top a{color:var(--ink);text-decoration:none;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+.top a[aria-current]{text-decoration:underline;text-decoration-color:var(--coral);text-decoration-thickness:3px;text-underline-offset:7px}
+.top .logo{font-weight:800;font-size:21px;gap:9px}
+h1,h2,h3{line-height:1.08;margin:0 0 14px;font-weight:800;text-wrap:balance}h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(27px,3.6vw,38px)}h3{font-size:20px}
+p{margin:0 0 16px;max-width:64ch}
+.btn,button{font:600 16px Archivo,Arial,sans-serif;background:var(--coral);color:#1d0d07;border:0;border-radius:6px;padding:12px 20px;min-height:46px;display:inline-flex;align-items:center;text-decoration:none;cursor:pointer}
+.btn:hover,button:hover{background:#ff8463}:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.petrol{background:var(--petrol);color:#f1faf7}.petrol a:not(.btn){color:#c4f0e6}.soft{background:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);padding-block:0;padding-right:0;gap:32px;align-items:center}
+.hero>div{padding-block:40px}.hero svg{width:100%;height:100%;min-height:420px;display:block}
+.acts{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:0 32px}
+.list a{display:block;padding:18px 0;border-top:1px solid var(--line);color:var(--ink);text-decoration:none}.list a:hover h3{text-decoration:underline}
+.list h3{margin-bottom:5px}.list p{margin:0}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px)}
+.deals{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
+.deal{border:2px dashed var(--link);border-radius:10px;padding:22px;background:var(--bg)}.deal b{font-size:38px;line-height:1.1;display:block;margin-bottom:6px}
+.note{font-size:14px}dl{display:grid;grid-template-columns:auto 1fr;gap:8px 24px;margin:0}dt{font-weight:600}dd{margin:0}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}label{font-weight:600;display:grid;gap:6px;align-content:start}.w{grid-column:1/-1}
+input,select,textarea{font:16px Archivo,Arial,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--link);border-radius:6px;padding:10px 12px;min-height:46px;width:100%}
+input[type=range]{padding:0;accent-color:var(--coral);border:0;background:none}
+output{display:block;font-weight:800;font-size:clamp(40px,6vw,64px);line-height:1.1}li{margin-bottom:8px}
+[hidden]{display:none!important}
+@media(max-width:760px){.hero,.two{grid-template-columns:minmax(0,1fr)}.hero{padding-left:0;gap:0}.hero>div{padding:34px 16px 24px}.hero svg{min-height:0;height:290px}.top nav{margin-left:0;gap:0 15px}}
+@media(max-width:430px){form{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<header class="band top"><a class="logo" href="#home"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="15" fill="#ff6a45"/><path d="M8 21 15 6l7 15h-5v4h-4v-4z" fill="#0d4a4e"/></svg>Juniper Lane Auto</a>
+<nav aria-label="Main"><a href="#home">Home</a><a href="#services">Services</a><a href="#specials">Specials</a><a href="#financing">Financing</a><a href="#book">Book a visit</a></nav></header>
+<main>
+<section data-v="home"><div class="band hero petrol"><div><h1>Car trouble, sorted by people who explain it</h1><p>Repairs and maintenance for most makes. We show you what we found and what it costs before we pick up a wrench.</p><div class="acts"><a class="btn" href="#book">Book a visit</a><a href="tel:+15550100142">Call (555) 010-0142</a></div></div>
+<svg viewBox="0 0 640 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A coral hatchback raised on a two-post lift in a repair bay">
+<defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#8fd6cf"/><stop offset="1" stop-color="#ffd9b8"/></linearGradient><linearGradient id="c" x2="0" y2="1"><stop stop-color="#ff8260"/><stop offset="1" stop-color="#e84f2c"/></linearGradient></defs>
+<path fill="#176267" d="M0 0h640v480H0z"/><path fill="url(#s)" d="M70 60h500v300H70z"/><circle cx="450" cy="150" r="42" fill="#fff3dc"/>
+<path fill="#74b9b1" d="M70 280q90-70 180-25t170-20 150 25v100H70z"/><path fill="#3f918d" d="M70 325q120-50 240-15t260-20v70H70z"/>
+<path stroke="#0d4a4e" stroke-width="7" d="M237 60v300M403 60v300M70 160h500" fill="none"/><path fill="#0a3b3f" d="M54 40h532v24H54z"/>
+<path fill="#c9ddd6" d="M0 360h640v120H0z"/><path fill="#a9c6be" d="M100 415q220-34 440 0-220 40-440 0"/>
+<path fill="#f3f7f5" d="M96 80h30v335H96zM514 80h30v335h-30z"/><path fill="#b9cdc8" d="M116 80h10v335h-10zM534 80h10v335h-10z"/><path fill="#0a3b3f" d="M78 408h66v14H78zM496 408h66v14h-66zM120 285h110v12H120zM410 285h110v12H410z"/>
+<path fill="url(#c)" d="M142 262q-6-42 26-52l56-12 48-46q12-11 30-11h86q20 0 32 15l34 44 32 10q20 7 18 52z"/><path fill="#c43d1e" d="M141 246h364l-1 24H143z"/><path stroke="#ffc0ab" stroke-width="4" fill="none" d="M274 156q12-11 30-11h82q18 0 30 13"/>
+<path fill="#123e42" d="m246 198 40-37q7-6 17-6h30v43zM345 155h40q13 0 21 10l25 33h-86z"/><path fill="#6fb3b0" d="m262 198 38-43h14l-36 43zM358 198l24-43h12l-22 43z"/>
+<path stroke="#b53719" stroke-width="3" fill="none" d="M339 200v60M243 202l6 58"/><path fill="#ffe9b0" d="m145 224 24-8 4 15-28 7z"/><path fill="#8e1f10" d="M489 214h14l2 20h-16z"/><path fill="#ffc0ab" d="M350 212h24v5h-24z"/>
+<g id="w"><circle cx="206" cy="272" r="37" fill="#142426"/><circle cx="206" cy="272" r="22" fill="#dbe7e4"/><path stroke="#6d8a87" stroke-width="5" d="M206 252v40M187 262l38 20M187 282l38-20"/><circle cx="206" cy="272" r="6" fill="#142426"/></g><use href="#w" x="238"/>
+<path fill="#e84f2c" d="M268 350h104v74H268z"/><path fill="#c43d1e" d="M352 350h20v74h-20z"/><path stroke="#ffc0ab" stroke-width="4" d="M280 368h64M280 388h64M280 408h64"/><circle cx="284" cy="428" r="7" fill="#142426"/><circle cx="356" cy="428" r="7" fill="#142426"/></svg></div>
+<div class="band"><h2>What can we fix for you?</h2><div class="list" data-list></div></div>
+<div class="band soft two"><div><h2>How a visit goes</h2><ol><li>Tell us the symptom, by phone or with the booking form.</li><li>We inspect the car and send a written estimate.</li><li>You approve the work, or don't. Nothing starts without a yes.</li><li>Pick up the car, and see the parts we replaced if you like.</li></ol></div><div><h2>Find us</h2><dl><dt>Hours</dt><dd>Monday to Saturday, 8 am to 6 pm<br>Closed Sunday</dd><dt>Phone</dt><dd>(555) 010-0142</dd><dt>Address</dt><dd>100 Juniper Lane, Sampletown</dd></dl></div></div></section>
+<section data-v="services" hidden><div class="band"><h1>Services</h1><p>Pick a service to see the warning signs and what we do about them.</p><div class="list" data-list></div></div></section>
+<section data-v="detail" hidden><div class="band petrol"><h1 id="dn"></h1><p id="dd"></p><a class="btn" id="db" href="#book">Book this service</a></div><div class="band two"><div><h2>Signs you need it</h2><ul id="ds"></ul></div><div><h2>What we do</h2><ul id="dw"></ul></div></div><div class="band soft"><a href="#services">See all services</a></div></section>
+<section data-v="specials" hidden><div class="band soft"><h1>Specials</h1><p>Mention the offer when you book.</p><div class="deals" id="deals"></div><p class="note" style="margin-top:20px">Sample offers for this demo.</p></div></section>
+<section data-v="financing" hidden><div class="band petrol two"><div><h1>Spread the cost of a big repair</h1><p>Move the sliders to see what a repair might cost each month.</p><p class="note">Illustration only, not a credit offer. The rate is a sample figure.</p></div><div><output id="pay" for="amt mon apr"></output><p>per month</p><label for="amt"><span>Repair cost: <span id="at"></span></span><input id="amt" type="range" min="200" max="5000" step="50" value="1200"></label><label for="mon"><span>Months: <span id="mt"></span></span><input id="mon" type="range" min="3" max="36" step="3" value="12"></label><label for="apr"><span>Yearly rate: <span id="rt"></span></span><input id="apr" type="range" min="0" max="30" step="1" value="10"></label></div></div></section>
+<section data-v="book" hidden><div class="band two"><div><h1>Book a visit</h1><p>Send a preferred day and we'll call to confirm the time.</p><dl><dt>Hours</dt><dd>Monday to Saturday, 8 am to 6 pm</dd><dt>Phone</dt><dd>(555) 010-0142</dd></dl></div><div><form id="f"><label for="nm">Name<input id="nm" required autocomplete="name"></label><label for="ph">Phone<input id="ph" type="tel" required autocomplete="tel"></label><label for="car">Year, make and model<input id="car" required></label><label for="day">Preferred day<input id="day" type="date" required></label><label class="w" for="svc">Service<select id="svc"></select></label><label class="w" for="msg">What's the car doing?<textarea id="msg" rows="4"></textarea></label><button class="w">Request appointment</button></form><p id="ok" role="status" style="margin-top:16px"></p></div></div></section>
+</main>
+<footer class="band petrol" style="background:#08363a"><div class="two"><div><h3>Juniper Lane Auto</h3><p>100 Juniper Lane, Sampletown<br>(555) 010-0142</p></div><p class="note">Demo website. The business, address, phone number, prices and offers are fictional.</p></div></footer>
+<script>{
+const $=i=>document.getElementById(i),S=[
+['inspection','State inspection','Get checked and back on the road before your sticker runs out.',['Your registration is coming due','A warning light is on','You just bought a used car'],['Check lights, tires, brakes and wipers','Read emissions data where required','List anything that needs fixing to pass']],
+['air-conditioning','Air conditioning','Cold air again, with the leak found rather than topped up.',['Air blows warm at idle','A musty smell from the vents','Clicking when the AC starts'],['Measure system pressure','Trace leaks before recharging','Test vent temperature afterward']],
+['heating','Heating and climate control','Heat, defrost and fan problems traced to the part at fault.',['No heat once the engine is warm','Windows stay fogged','The fan works on one speed only'],['Check coolant level and flow','Test the blower and controls','Inspect the heater core']],
+['cooling','Radiator and coolant','Fresh coolant keeps an engine from cooking itself in traffic.',['The temperature gauge climbs','Rusty or cloudy coolant','A sweet smell or puddle'],['Pressure-test the system','Flush and refill with the right coolant','Check hoses, cap and thermostat']],
+['battery','Battery and charging','Find out whether it is the battery, the alternator or a drain.',['Slow cranking in the morning','Dim lights at idle','Repeated jump starts'],['Load-test the battery','Measure alternator output','Clean or replace the terminals']],
+['filters','Air and cabin filters','A small job that helps the engine and the people breathe.',['Weak airflow from the vents','Dusty dashboard','It has been over a year'],['Show you the old filter','Clean out the housing','Fit the right size replacement']],
+['windshield','Windshield repair','Fix a chip early, before it becomes a full crack.',['A chip smaller than a coin','A crack that is growing','Water leaks at the edge'],['Judge repair against replacement','Fill chips with clear resin','Check the seal and wipers']],
+['audio','Audio installation','Speakers, head units and cameras fitted without rattles.',['Crackling speakers','No phone connection','You want a backup camera'],['Confirm what fits your dash','Wire it safely and out of sight','Set it up with your phone']]];
+document.querySelectorAll('[data-list]').forEach(e=>e.innerHTML=S.map(s=>`<a href="#service-${s[0]}"><h3>${s[1]}</h3><p>${s[2]}</p></a>`).join(''));
+$('svc').innerHTML='<option>Not sure yet</option>'+S.map(s=>`<option>${s[1]}</option>`).join('');
+$('deals').innerHTML=[['$15 off','Radiator and coolant flush'],['Free','Battery test with any service'],['10% off','Air conditioning repair']].map(d=>`<div class="deal"><b>${d[0]}</b><p>${d[1]}</p><a class="btn" href="#book">Book with this offer</a></div>`).join('');
+let last;const show=first=>{const h=location.hash.slice(1),s=S.find(x=>'service-'+x[0]===h),v=s?'detail':document.querySelector(`[data-v="${CSS.escape(h)}"]`)?h:'home';
+if(s){$('dn').textContent=s[1];$('dd').textContent=s[2];[['ds',3],['dw',4]].forEach(([i,n])=>$(i).innerHTML=s[n].map(x=>`<li>${x}</li>`).join(''));last=s[1]}
+document.querySelectorAll('[data-v]').forEach(e=>e.hidden=e.dataset.v!==v);
+document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+(s?'services':v)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(first!==true)scrollTo(0,0)};
+$('db').onclick=()=>{$('svc').value=last};addEventListener('hashchange',show);show(true);
+const calc=()=>{const a=+$('amt').value,n=+$('mon').value,y=+$('apr').value,r=y/1200;$('pay').textContent='$'+(r?a*r/(1-(1+r)**-n):a/n).toFixed(2);$('at').textContent='$'+a.toLocaleString('en-US');$('mt').textContent=n;$('rt').textContent=y+'%'};
+['amt','mon','apr'].forEach(i=>$(i).addEventListener('input',calc));calc();
+const d=new Date();$('day').min=[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
+$('day').oninput=e=>e.target.setCustomValidity(new Date(e.target.value+'T12:00').getDay()===0?'We are closed on Sunday. Please pick another day.':'');
+$('f').onsubmit=e=>{e.preventDefault();$('ok').textContent='Demo only: nothing was sent. On the live site, this request would go to the shop.';e.target.reset()};
+}</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={};document.querySelectorAll('input,textarea,select').forEach(e=>was[e.id]=v(e));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(d=>{if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i);if(e&&was[i]===a&&v(e)!==b){e.value=b;for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))}})})</script>
+</body></html>
